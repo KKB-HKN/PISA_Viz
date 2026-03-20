@@ -1,0 +1,32 @@
+# Azure / Kudu: exclude from repo-based deploys (ZIP built by build_deployment_zip.ps1 is unaffected).
+# Do NOT exclude startup.sh — App Service needs it.
+*.ipynb
+*.md
+*.bat
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.env
+.venv
+venv/
+ENV/
+env/
+*.log
+*.tmp
+*.cache
+data_cache/
+tmp/
+*.geojson
+*.csv
+deployment_package/
+*.zip
+.git/
+.vscode/
+.idea/

@@ -1,0 +1,24 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+ENV/
+env/
+.env
+.env.*
+*.zip
+deployment_package/
+.idea/
+.vscode/
+*.log
+.DS_Store
+Thumbs.db
+data_cache/
+data_pockets/
+tmp/
+
+# Population GeoJSON is huge (>100MB); keep in Azure blob, not GitHub
+samples/Viz_new/*_pop_with_access.geojson
+samples/Viz_new/*_pop_without_access.geojson
